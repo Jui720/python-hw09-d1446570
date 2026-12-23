@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<!-- 宣告使用 HTML5 文件類型 -->
+<html lang="zh-Hant">
+<!-- html 包住整份文件；lang="zh-Hant" 表示主要使用繁體中文 -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="走進綠川水岸廊道，認識舊城區水岸歷史、中山綠橋與防洪改造，透過清單、表格、照片、地圖和影片閱讀水岸故事。">
+    <meta name="author" content="梁睿桐">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph (OG) 社群分享標籤 -->
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_TW">
+    <meta property="og:title" content="綠川水岸廊道報導｜舊城區的水岸新生">
+    <meta property="og:description" content="走進綠川水岸廊道，認識舊城區水岸歷史、中山綠橋與防洪改造。">
+    <meta property="og:image" content="green_river.jpg">
+    <meta property="og:image:alt" content="台中綠川水岸廊道白天的清澈水景與步道">
+
+    <title>綠川水岸廊道報導｜舊城區的水岸新生</title>
+
+    <!--
+        方法三：外部 CSS 樣式表（相對路徑）。
+        從本 HTML 檔案所在資料夾（HW07_D1446570/）出發，進入 css 子資料夾，讀取 hw07.css。
+        已移除 HW06 的 <style> 元素與所有行內 style 屬性。
+    -->
+    <link rel="stylesheet" href="css/hw07.css">
+</head>
+
+<body>
+    <!-- 頁首語意元素；id="top" 為「回到頁首」連結目的地 -->
+    <header id="top">
+        <h1>綠川水岸廊道：舊城區的水岸新生</h1>
+        <p>從日治時期的新盛川到現代親水廊道，重現台中舊城的水岸記憶。</p>
+        <p>作者：梁睿桐（行銷二甲 D1446570）｜報導整理日期：<time datetime="2026-12-23">2026 年 12 月 23 日</time></p>
+        <p><small>本文為資料整理型教學報導，非現場採訪紀錄。</small></p>
+    </header>
+
+    <!-- 導覽區語意元素 -->
+    <nav aria-label="報導目錄">
+        <h2>報導目錄</h2>
+        <ul>
+            <li><a href="#intro">綠川簡介</a></li>
+            <li><a href="#highlights">水岸特色與散步順序</a></li>
+            <li><a href="#tips">走進綠川走讀提醒（aside）</a></li>
+            <li><a href="#table">景點比較表</a></li>
+            <li><a href="#photo">水岸景觀照片</a></li>
+            <li><a href="#map">地理位置與地圖</a></li>
+            <li><a href="#video">影音報導</a></li>
+            <li><a href="#sources">資料來源</a></li>
+        </ul>
+    </nav>
+
+    <!-- 主內容語意元素 -->
+    <main>
+        <article aria-label="綠川水岸廊道專題報導">
+            <section id="intro">
+                <h2>一、綠川簡介</h2>
+                <p>
+                    綠川位於台中舊城區，原名「無名溪」或「新盛川」，日治時期因河岸微風拂柳、景緻優美，
+                    於 <strong>1912 年</strong>由官方正式命名為
+                    <!-- 遷移 1：改由 css/hw07.css 中的 .reading-focus 規則提供外觀 -->
+                    <mark class="reading-focus">綠川</mark>。
+                    它與柳川、梅川、麻園頭溪並列為台中市區的四大河川，見證了台中鐵道與舊市區的百年發展歷程。
+                </p>
+                <p>
+                    早期隨著城市迅速發展與人口聚集，綠川曾面臨水質惡化與加蓋問題。
+                    近年來台中市政府推動「新盛綠川水岸廊道」整治計畫，
+                    導入防洪水利工程、水質淨化環境營造以及防洪安全測試，讓綠川重新恢復清亮的水質與親水空間。
+                </p>
+                <p>
+                    如今的綠川結合了自然生態與百年歷史橋樑，例如列為市定古蹟的<strong>中山綠橋</strong>，
+                    讓市民與遊客能在漫步於水岸邊時，輕鬆體驗文化人文與現代水岸美學。
+                    本篇以綠川景點整理與建議散步順序，介紹這座舊城水岸。
+                </p>
+                <p>廊道位置：台中市中區綠川西街與綠川東街沿線。<br>閱讀重點：水岸整治歷史、市定古蹟與親水生態空間。</p>
+            </section>
+
+            <section id="highlights">
+                <h2>二、水岸特色與散步順序</h2>
+                <h3>值得留意的三個特色</h3>
+                <ul>
+                    <li><strong>古蹟橋樑：</strong>中山綠橋建於 1908 年，展現優美的拱橋結構與日治時期鐵藝風格。</li>
+                    <li><strong>水質淨化：</strong>透過地下水質淨化廠，將過往黑水溝翻轉為清澈可見魚群的親水廊道。</li>
+                    <li><strong>藝術燈飾：</strong>結合季節性燈光藝術展演，營造出夜晚與白天截然不同的河岸風情。</li>
+                </ul>
+
+                <h3>建議散步順序</h3>
+                <!-- 遷移 2：改由 css/hw07.css 中的 .route-note 規則提供外觀 -->
+                <p class="route-note">以下是本報導規劃的散步建議，並非官方指定路線。</p>
+                <ol>
+                    <li>從台中火車站前站出發，步行至綠川水岸入口處。</li>
+                    <li>沿著綠川親水步道漫步，觀察整治後的水質與水岸生態景觀。</li>
+                    <li>造訪百年古蹟中山綠橋，細細欣賞橋身古典造型與歷史解說。</li>
+                    <li>順遊周邊宮原眼科或舊城特色商圈，體驗濃厚的台中舊城文化。</li>
+                </ol>
+            </section>
+
+            <!-- 主要補充資訊區塊，由 css/hw07.css 中的 ID 選擇器 #tips 設定樣式 -->
+            <aside id="tips" aria-label="綠川參觀補充提醒">
+                <h3>走進綠川走讀提醒（aside 補充區塊）</h3>
+                <p>綠川水岸廊道為開放式親水空間，參觀時請留意以下事項：</p>
+                <ul>
+                    <li>水岸階梯濕滑，雨天或夜間漫步時請注意腳步安全。</li>
+                    <li>請維護生態環境，請勿餵食河道內魚群或拋棄垃圾。</li>
+                </ul>
+
+                <details>
+                    <summary>點擊展開：大雨及颱風期間安全須知</summary>
+                    <p><small>綠川具備防洪排水功能，當接獲強降雨或豪雨特報時，請勿進入親水河道範圍，以策安全。</small></p>
+                </details>
+            </aside>
+
+            <section id="table">
+                <h2>三、景點比較表</h2>
+                <!-- 表格框線與內距由 css/hw07.css 統一設定，不使用 border="1" -->
+                <table>
+                    <caption>綠川水岸廊道三處景點特色與觀察重點</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">景點名稱</th>
+                            <th scope="col">主要特色</th>
+                            <th scope="col">建議觀察重點</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">中山綠橋</th>
+                            <td>建於 1908 年的百年市定古蹟橋樑</td>
+                            <td>拱形橋墩造型與日治時代的裝飾細節</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">親水景觀步道</th>
+                            <td>河道景觀重塑與自然防洪水岸</td>
+                            <td>植栽配置、水流造景與親水平台設計</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">櫻橋（復原區）</th>
+                            <td>日治時期舊橋名重現與水利工程點</td>
+                            <td>舊城區歷史文史對照與周邊街道景觀</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="photo">
+                <h2>四、水岸景觀照片</h2>
+                <figure>
+                    <!-- 本機圖片路徑從本 HTML 所在資料夾出發 -->
+                    <img
+                        src="green_river.jpg"
+                        alt="台中綠川水岸廊道白天的清澈水景與步道"
+                        width="480">
+                    <figcaption>
+                        綠川水岸廊道是台中舊城區重要的親水休憩景點。
+                        圖片來源：<a href="https://travel.taichung.gov.tw/zh-tw/attractions/intro/1260" target="_blank" rel="noopener noreferrer">臺中觀光旅遊網「綠川水岸廊道」</a>。
+                    </figcaption>
+                </figure>
+            </section>
+
+            <section id="map">
+                <h2>五、地理位置與地圖</h2>
+                <p>綠川水岸廊道位於台中火車站附近，交通便利。地址為：<strong>台中市中區綠川西街與綠川東街沿線</strong>。</p>
+
+                <iframe
+                    class="media-frame map-frame"
+                    title="綠川水岸廊道 Google 地圖位置"
+                    src="https://maps.google.com/maps?q=24.137837,120.683617&amp;z=16&amp;output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+
+                <p>
+                    若地圖無法正常顯示，請至
+                    <a href="https://maps.google.com/?q=24.137837,120.683617" target="_blank" rel="noopener noreferrer">Google 地圖查看綠川水岸廊道位置（另開分頁）</a>。
+                </p>
+            </section>
+
+            <!-- 次要補充區塊，套用 css/hw07.css 中的 .extra-tips -->
+            <aside id="tips-extra" class="extra-tips" aria-label="走讀小提醒">
+                <h3>走讀小提醒</h3>
+                <details open>
+                    <summary>▼ 出發前與走讀時，記得這三件事</summary>
+                    <ul>
+                        <li>穿著舒適易走鞋款，水岸步道階梯濕滑時請留意腳步安全。</li>
+                        <li>欣賞舊城古蹟中山綠橋，保持環境整潔並維護河道親水生態。</li>
+                        <li>順遊周邊宮原眼科與舊城商圈，用相機或隨手筆記記錄歷史建築細節。</li>
+                    </ul>
+                </details>
+            </aside>
+
+            <section id="video">
+                <h2>六、影音報導</h2>
+                <p>透過下方影片認識綠川水岸廊道的歷史與整治成果，再比較影片畫面與本文介紹的景點。</p>
+                <iframe
+                    class="media-frame video-frame"
+                    src="https://www.youtube.com/embed/Q43YxXvOnvI"
+                    title="台中綠川水岸廊道介紹影片"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+                <p>
+                    若播放器無法播放，請
+                    <a href="https://www.youtube.com/watch?v=Q43YxXvOnvI" target="_blank" rel="noopener noreferrer">在 YouTube 觀看綠川水岸介紹影片（另開分頁）</a>。
+                </p>
+                <p><small>影片為外部作者發布之景點介紹，現場狀況請以最新官方資訊為準。</small></p>
+            </section>
+
+            <section id="sources">
+                <h2>七、資料來源</h2>
+                <p>本報導依下列資料整理，散步順序與觀察建議由梁睿桐規劃。</p>
+                <ul>
+                    <li><a href="https://travel.taichung.gov.tw/zh-tw/attractions/intro/1260" target="_blank" rel="noopener noreferrer">臺中觀光旅遊網：綠川水岸廊道（含圖片來源）</a></li>
+                    <li><a href="https://www.water.taichung.gov.tw/" target="_blank" rel="noopener noreferrer">臺中市政府水利局：綠川水環境改善計畫</a></li>
+                    <li><a href="https://www.youtube.com/watch?v=Q43YxXvOnvI" target="_blank" rel="noopener noreferrer">YouTube：台中綠川水岸介紹影片</a></li>
+                    <li><a href="https://maps.google.com/?q=24.137837,120.683617" target="_blank" rel="noopener noreferrer">Google 地圖：綠川水岸廊道地理位置</a></li>
+                </ul>
+                <!-- 遷移 3：改由 css/hw07.css 中的 .report-disclaimer 規則提供外觀 -->
+                <p><small class="report-disclaimer">資料整理日期：2026 年 12 月 23 日（所有資訊以官方最新公告為準）。</small></p>
+            </section>
+        </article>
+    </main>
+
+    <!-- 頁尾語意元素 -->
+    <footer>
+        <p>第七次外部 CSS 樣式表作業｜綠川水岸廊道報導（作者：梁睿桐｜學號：D1446570）</p>
+        <p><a href="#top">回到頁首</a></p>
+    </footer>
+</body>
+</html>

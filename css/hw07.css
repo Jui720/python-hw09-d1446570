@@ -1,0 +1,262 @@
+/*
+    第七次作業：外部 CSS 樣式表（綠川水岸廊道報導）
+    作者：梁睿桐（行銷二甲 D1446570）
+    說明：由 HW06_D1446570.html 的 <style> 元素與三處行內 style 屬性分離而來，
+          完整保留原有配色、字級、間距、框線、圓角、媒體比例與窄視窗規則。
+*/
+
+/* 元素選擇器：設定整頁基礎字型、行高、文字顏色與背景色 */
+body {
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+    line-height: 1.8;
+    color: #24332d;
+    background-color: #f3f7f4;
+    margin: 0 auto;
+    padding: 24px 18px 48px;
+    max-width: 920px;
+}
+
+/* 元素選擇器：頁首區塊使用深綠底白字與圓角、下外距拉開間距 */
+header {
+    background-color: #1f5c4a;
+    color: #ffffff;
+    padding: 28px 26px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    border-bottom: 5px solid #8ec2a8;
+}
+
+/* 後代選擇器：調整頁首內的主標題字級與間距 */
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 2rem;
+    line-height: 1.3;
+}
+
+header p {
+    margin: 6px 0;
+}
+
+/* 元素選擇器：導覽目錄區塊使用淺綠底與左側強調框線 */
+nav {
+    background-color: #e6f0ea;
+    padding: 16px 22px;
+    border-radius: 10px;
+    border-left: 5px solid #2b7a62;
+    margin-bottom: 24px;
+}
+
+nav h2 {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+    color: #1b4d3e;
+}
+
+nav ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+nav li {
+    margin-bottom: 4px;
+}
+
+/* 元素選擇器：連結預設顏色與滑鼠移入（:hover）、鍵盤焦點（:focus-visible）提示 */
+a {
+    color: #1a5c48;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: #0e382b;
+    background-color: #d6ebe0;
+}
+
+a:focus-visible {
+    outline: 3px solid #d97706;
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+/* 元素選擇器：主要報導章節使用白底卡片、框線與內外距區隔 */
+section {
+    background-color: #ffffff;
+    padding: 22px 24px;
+    border: 1px solid #d2dfd8;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+h2 {
+    color: #1b4d3e;
+    font-size: 1.45rem;
+    margin-top: 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #cfe0d7;
+}
+
+h3 {
+    color: #2b6b57;
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+}
+
+p {
+    margin: 10px 0;
+}
+
+ul, ol {
+    padding-left: 22px;
+    margin: 8px 0 12px;
+}
+
+/* ID 選擇器：為主要補充提醒區塊 #tips 設定暖色系底色與虛線框線，區別於一般章節 */
+#tips {
+    background-color: #fdf8eb;
+    border: 2px dashed #c89d46;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 22px;
+}
+
+#tips h3 {
+    margin-top: 0;
+    color: #8a641c;
+}
+
+/* 類別選擇器：次要走讀小提醒區塊 .extra-tips */
+.extra-tips {
+    background-color: #eef5f2;
+    border-left: 4px solid #3c8d74;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 22px;
+}
+
+/* 元素選擇器：表格改用 CSS 框線與 border-collapse 合併框線 */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.96rem;
+}
+
+caption {
+    font-weight: bold;
+    color: #1b4d3e;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+th, td {
+    border: 1px solid #b8cbc1;
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+thead th {
+    background-color: #1f5c4a;
+    color: #ffffff;
+}
+
+tbody th {
+    background-color: #edf4f0;
+    color: #1f4d3f;
+}
+
+/* 元素選擇器：圖片容器與圖說樣式 */
+figure {
+    margin: 12px 0;
+    padding: 12px;
+    background-color: #f6faf7;
+    border: 1px solid #d5e2db;
+    border-radius: 8px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #4a5d55;
+    margin-top: 8px;
+    line-height: 1.6;
+}
+
+/* 類別選擇器：讓嵌入的地圖與影片維持 16:9 比例且不超出內容區 */
+.media-frame {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 1px solid #c6d6ce;
+    border-radius: 8px;
+    display: block;
+    margin: 12px 0;
+}
+
+.map-frame {
+    border-color: #7ca893;
+}
+
+.video-frame {
+    border-color: #486b5c;
+}
+
+/* 元素選擇器：頁尾區塊樣式 */
+footer {
+    text-align: center;
+    padding: 18px 20px;
+    margin-top: 26px;
+    background-color: #e6f0ea;
+    border-top: 3px solid #1f5c4a;
+    border-radius: 8px;
+    color: #2f463d;
+    font-size: 0.95rem;
+}
+
+/* =====================================================================
+   以下三項為從 HW06 行內 style 屬性遷移而來的類別選擇器規則
+   ===================================================================== */
+
+/* 遷移 1（原 mark 的行內樣式）：突顯閱讀焦點關鍵字「綠川」 */
+.reading-focus {
+    background-color: #d7efe2;
+    color: #164435;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* 遷移 2（原 p 的行內樣式）：散步順序前的深綠色左側強調提醒文字 */
+.route-note {
+    color: #245c49;
+    padding-left: 12px;
+    border-left: 3px solid #245c49;
+}
+
+/* 遷移 3（原 small 的行內樣式）：資料整理聲明之灰綠色斜體附註 */
+.report-disclaimer {
+    color: #556b62;
+    font-style: italic;
+}
+
+/* 窄視窗響應式調整：縮小手機版內距與主標題字級 */
+@media (max-width: 600px) {
+    body {
+        padding: 12px 10px 32px;
+    }
+
+    header h1 {
+        font-size: 1.55rem;
+    }
+
+    section, nav, header, #tips {
+        padding: 16px 14px;
+    }
+}
