@@ -1,0 +1,174 @@
+/* css/style.css - 負責色彩系統、字型層次、卡片質感與互動效果 */
+:root {
+    --primary: #1f5c4a;
+    --primary-light: #e6f1ec;
+    --accent: #3d8b74;
+    --bg-page: #f4f7f5;
+    --bg-card: #ffffff;
+    --text-main: #22302b;
+    --text-muted: #52645d;
+    --border-soft: #d4e0da;
+}
+
+body {
+    font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-main);
+    line-height: 1.8;
+}
+
+/* 導覽列樣式 */
+.top-navbar {
+    background-color: var(--primary);
+    color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* 側邊欄樣式 */
+.side-sidebar {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-top: 4px solid var(--primary);
+    border-radius: 10px;
+}
+
+.side-sidebar h3 {
+    color: var(--primary);
+    font-size: 1.1rem;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.side-sidebar a {
+    color: var(--text-main);
+    text-decoration: none;
+    display: block;
+    padding: 6px 8px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.side-sidebar a:hover {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+/* 內容卡片樣式 */
+.content-box {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-soft);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.hero-box {
+    background: linear-gradient(135deg, #1f5c4a, #327a64);
+    color: #ffffff;
+    border: none;
+}
+
+.hero-box h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.hero-box h2 {
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: #e2f1ea;
+    border: none;
+    padding: 0;
+}
+
+.content-box h2 {
+    color: var(--primary);
+    font-size: 1.4rem;
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid var(--primary-light);
+}
+
+.content-box h3 {
+    color: var(--accent);
+    font-size: 1.15rem;
+    margin-top: 16px;
+    margin-bottom: 6px;
+}
+
+.content-box h4 {
+    font-weight: 400;
+    font-size: 1rem;
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.media-container img,
+.media-container iframe {
+    border-radius: 8px;
+}
+
+.source-list {
+    padding-left: 20px;
+}
+
+.source-list li {
+    margin-bottom: 10px;
+}
+
+.source-list a {
+    color: var(--primary);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.source-list a:hover {
+    color: var(--accent);
+}
+
+.team-card {
+    background-color: var(--primary-light);
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+}
+
+.team-card h3 {
+    margin-top: 0;
+    color: var(--primary);
+}
+
+.footer {
+    background-color: var(--primary-light);
+    border-radius: 10px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.footer a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}

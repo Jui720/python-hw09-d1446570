@@ -1,0 +1,139 @@
+/* css/layout.css - 負責全站 Grid System 版面配置、固定導覽列、側邊欄與 RWD */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* 上方固定導覽列 */
+.top-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 28px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+/* 主體 CSS Grid System：左側固定側邊欄 + 右側主內容 */
+.main-container {
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* 左側欄跟隨畫面滑動 */
+.side-sidebar {
+    position: sticky;
+    top: 84px;
+    padding: 20px;
+}
+
+.side-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 12px;
+}
+
+.side-sidebar li {
+    margin-bottom: 10px;
+}
+
+/* 右側內容區 */
+.content-area {
+    display: grid;
+    gap: 22px;
+    min-width: 0;
+}
+
+.content-box {
+    padding: 26px;
+}
+
+/* 圖片與嵌入媒體容器 */
+.media-container {
+    margin: 14px 0;
+    width: 100%;
+}
+
+.media-container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.video-wrapper iframe,
+.map-wrapper iframe {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+    display: block;
+}
+
+/* 團隊頁面三欄 Grid */
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.team-card {
+    padding: 18px;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+/* RWD 響應式斷點：平板與手機 */
+@media (max-width: 900px) {
+    .main-container {
+        grid-template-columns: 1fr;
+    }
+
+    .side-sidebar {
+        position: static;
+    }
+
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .top-navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 14px 16px;
+    }
+
+    .main-container {
+        padding: 0 12px;
+        margin: 16px auto;
+    }
+
+    .content-box {
+        padding: 18px;
+    }
+}
